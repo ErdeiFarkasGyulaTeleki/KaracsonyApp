@@ -25,7 +25,7 @@
 
         public override string ToString()
         {
-            return $"{Kod} - {AjandekNev} ({Kategoria} | [{Muhely}) - Súly: {SulyGramm} g | Költség: {GyartasiKoltsegEur} EUR";
+            return $"[{Kod}] - {AjandekNev} ({Kategoria} | {Muhely}) - Súly: {SulyGramm} g | Költség: {GyartasiKoltsegEur} EUR";
         }
     }
 }
